@@ -1,0 +1,35 @@
+https://attack.mitre.org/
+
+ATT&CK - Adversarial Tactics, Techniques, and Common Knowledge
+
+1. MITRE Framework describes how adversaries penetrate networks and move laterally, escalate privileges and evade your defences.
+    Organizes adversary behaviour into a set of tactics.
+      eg : Lateral movement, Defence evasion, Exfiltration
+    There are a set of techniques within each tactic based on the ways the adversary may try to achieve that objective.
+    Each technique in a tactic includes-
+      - description of the method used by the adversary
+      - the systems/platforms it applies to
+      - what specific adversary group uses this technique
+      - how to mitigate the behaviour
+      - any published references to the technique being employed
+
+    ATT&CK helps you understand how adversaries might operate, so you can plan how to detect/stop that behaviour.
+
+2. ATT&CK also helps detect an adversary's action.
+      The framework includes resources designed to help you develop analytics that detect the techniques used by an adversary
+
+3. ATT&CK also maintains a library of information of known adversaries and the campaigns they have conducted.
+
+The framework is set into a series of technology domains like Windows, Linux etc.
+We can evaluate our defences and strengthen them using this framework. We can simulate attacker behaviour and analyze incidents.
+
+Tools That Use MITRE ATT&CK
+  - SIEMs like Splunk, Microsoft Sentinel
+  - EDR tools like CrowdStrike, SentinelOne
+  - Purple Teaming tools like Caldera (also by MITRE)
+  - Threat Intel platforms like MISP, ATT&CK Navigator
+
++++++++++++++++++++++++++++++++++++++++++++
+References:
+https://www.youtube.com/watch?v=Yxv1suJYMI8
+https://www.youtube.com/watch?v=WmQPtk3Ybxs
